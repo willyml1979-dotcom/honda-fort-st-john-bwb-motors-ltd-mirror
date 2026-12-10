@@ -1,7 +1,7 @@
 {
   "dealership": "Honda Fort St John Bwb Motors Ltd",
-  "generated_at": "2026-12-09T21:56:19",
-  "vehicle_count": 44,
+  "generated_at": "2026-12-09T22:17:46",
+  "vehicle_count": 60,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -198,11 +198,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Honda Civic Sedan",
-      "vin": "2HGFE2F59TH111237",
+      "name": "Search",
+      "vin": "2HGFE2F25TH110091",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/9026d8ea8466.html",
       "condition": "new",
-      "price": 34580.0,
+      "price": 30720.0,
       "price_currency": "CAD"
     },
     {
@@ -214,11 +214,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Honda CR-V",
-      "vin": "2HKRS4H29TH120093",
+      "name": "Search",
+      "vin": "2HGFE2F54TH107077",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/073515239837.html",
       "condition": "new",
-      "price": 41775.0,
+      "price": 34430.0,
       "price_currency": "CAD"
     },
     {
@@ -246,27 +246,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Honda Pilot",
-      "vin": "5FNYG1H71TB505475",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/838a74b4b037.html",
-      "condition": "new",
-      "price": 67450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Honda Pilot",
-      "vin": "5FNYG1H96TB505909",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/1059a38635ab.html",
-      "condition": "new",
-      "price": 68950.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New2026 Honda Ridgeline",
       "vin": "5FPYK3F80TB503097",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/8fd4a6e80974.html",
       "condition": "new",
       "price": 61540.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda Civic Sedan Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/aff789445ac9.html",
+      "condition": "new",
+      "price": 40730.0,
       "price_currency": "CAD"
     },
     {
@@ -318,6 +309,57 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027 Honda CR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/3a018e2d25fa.html",
+      "condition": "new",
+      "price": 42925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/0cc297a41b69.html",
+      "condition": "new",
+      "price": 46525.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/64a1218e6d2a.html",
+      "condition": "new",
+      "price": 46525.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/3ab055407e07.html",
+      "condition": "new",
+      "price": 46525.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/d0cee4c4d458.html",
+      "condition": "new",
+      "price": 42925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "vin": "2HKRS4H22VH104787",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/427d70e0110e.html",
+      "condition": "new",
+      "price": 42925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V",
+      "vin": "2HKRS4H56VH104527",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/cedfb4e12cce.html",
+      "condition": "new",
+      "price": 46525.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027 Honda CR-V Hybrid",
       "vin": "2HKRS6H99VH200215",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/7abe37988158.html",
@@ -334,11 +376,67 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027 Honda HR-V",
-      "vin": "3CZRZ2H38VM104922",
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/3a2dd126a392.html",
+      "condition": "new",
+      "price": 48500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/e2c0d7875f52.html",
+      "condition": "new",
+      "price": 54350.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/eeae2eb38436.html",
+      "condition": "new",
+      "price": 48500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/0d7656b805e6.html",
+      "condition": "new",
+      "price": 51850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/5356cde53b3c.html",
+      "condition": "new",
+      "price": 50450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/196c582b0bad.html",
+      "condition": "new",
+      "price": 50450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/e6943733546d.html",
+      "condition": "new",
+      "price": 51850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda CR-V Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/6de020e598de.html",
+      "condition": "new",
+      "price": 51850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Search",
+      "vin": "3CZRZ2H56VM107738",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/46d04df233a1.html",
       "condition": "new",
-      "price": 35650.0,
+      "price": 38950.0,
       "price_currency": "CAD"
     },
     {
@@ -347,6 +445,21 @@
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/8a1f565b7c5d.html",
       "condition": "new",
       "price": 38950.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda HR-V",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/445dab227d4c.html",
+      "condition": "new",
+      "price": 38950.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Honda HR-V",
+      "vin": "3CZRZ2H74VM109473",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/new/60a3cf3c8154.html",
+      "condition": "new",
+      "price": 41750.0,
       "price_currency": "CAD"
     }
   ]
