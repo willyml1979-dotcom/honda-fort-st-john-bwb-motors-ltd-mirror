@@ -1,7 +1,7 @@
 {
   "dealership": "Honda Fort St John Bwb Motors Ltd",
-  "generated_at": "2026-11-18T13:15:56",
-  "vehicle_count": 48,
+  "generated_at": "2026-12-09T21:56:19",
+  "vehicle_count": 44,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -9,38 +9,44 @@
       "name": "Used2014 Subaru XV Crosstrek",
       "vin": "JF2GPACC6E8329916",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/6089aa0dc01d.html",
+      "condition": "used",
+      "price": 13974.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2016 Honda Pilot",
+      "vin": "5FNYF6H99GB503092",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/8fcc84cf92c0.html",
+      "condition": "used",
+      "price": 22977.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2018 Honda CR-V",
+      "vin": "2HKRW2H94JH131165",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/08e88363349f.html",
+      "condition": "used",
+      "price": 21974.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2018 Honda CR-V",
+      "vin": "2HKRW2H59JH122703",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/ce8255357e36.html",
       "condition": "used"
     },
     {
-      "name": "Used2016 Dodge Journey",
-      "vin": "3C4PDCAB4GT249032",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/ea59ffc6dcdb.html",
-      "condition": "used",
-      "price": 10997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2016 Honda Civic Coupe",
-      "vin": "2HGFC3B4XGH425610",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/9cd4ca294cea.html",
-      "condition": "used",
-      "price": 20999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2019 Mazda Mazda3",
-      "vin": "JM1BPBCM5K1118038",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/080f9a5178b2.html",
-      "condition": "used",
-      "price": 22944.0,
-      "price_currency": "CAD"
+      "name": "Used2018 Honda CR-V",
+      "vin": "2HKRW2H55JH112847",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/6f061a6b464f.html",
+      "condition": "used"
     },
     {
       "name": "Used2020 Jeep Wrangler Unlimited",
       "vin": "1C4HJXDN0LW168480",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/064fffc5a97b.html",
       "condition": "used",
-      "price": 37997.0,
+      "price": 35774.0,
       "price_currency": "CAD"
     },
     {
@@ -48,7 +54,7 @@
       "vin": "3N1CP5BV4LL507542",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/262592d74c01.html",
       "condition": "used",
-      "price": 19746.0,
+      "price": 18974.0,
       "price_currency": "CAD"
     },
     {
@@ -56,7 +62,7 @@
       "vin": "1FMSK8DH0MGB62236",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/9c0af43a91a9.html",
       "condition": "used",
-      "price": 32476.0,
+      "price": 30940.0,
       "price_currency": "CAD"
     },
     {
@@ -68,45 +74,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2021 Jeep Compass",
-      "vin": "3C4NJDEB6MT544578",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/c8711f5fb9e7.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2022 Honda CR-V",
-      "vin": "2HKRW2H2XNH218755",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/2fff59e473f9.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2022 Jeep Grand Cherokee",
       "vin": "1C4RJHDT4N8582667",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/70cd3d012dad.html",
       "condition": "used",
-      "price": 38894.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2022 Ram 1500 Classic",
-      "vin": "1C6RR7FT7NS190907",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/8959ebf3ebbd.html",
-      "condition": "used",
-      "price": 34786.0,
+      "price": 38274.0,
       "price_currency": "CAD"
     },
     {
       "name": "Used2023 Honda HR-V",
       "vin": "3CZRZ2H56PM105894",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/699e47a26c17.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 29968.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2023 Hyundai Tucson Plug-In Hybrid",
       "vin": "KM8JDDA20PU108004",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/ae438d33556e.html",
       "condition": "used",
-      "price": 36477.0,
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
@@ -114,7 +102,7 @@
       "vin": "5XYP5DGC4PG405743",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/b677607cddcc.html",
       "condition": "used",
-      "price": 48996.0,
+      "price": 46970.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +110,7 @@
       "vin": "1GCUDEED0RZ193693",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/1c191de4dde4.html",
       "condition": "used",
-      "price": 57978.0,
+      "price": 49470.0,
       "price_currency": "CAD"
     },
     {
@@ -130,15 +118,7 @@
       "vin": "3GTUUGED7RG194741",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/247892cf7323.html",
       "condition": "used",
-      "price": 63978.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2024 Honda Civic Sedan",
-      "vin": "2HGFE2F39RH111679",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/04ad421fa161.html",
-      "condition": "used",
-      "price": 29288.0,
+      "price": 59994.0,
       "price_currency": "CAD"
     },
     {
@@ -150,31 +130,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2024 Honda HR-V",
-      "vin": "3CZRZ2H70RM105832",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/251844fe0ebe.html",
-      "condition": "used",
-      "price": 31978.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2024 Honda Ridgeline",
-      "vin": "5FPYK3F17RB500709",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/37e9b9c29893.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2024 Hyundai Venue",
       "vin": "KMHRC8A36RU337408",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/e6cefc90c460.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025 Acura MDX",
-      "vin": "5J8YE1H02SL800607",
-      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/9ef4139eb983.html",
       "condition": "used",
-      "price": 53974.0,
+      "price": 21847.0,
       "price_currency": "CAD"
     },
     {
@@ -182,7 +142,7 @@
       "vin": "2HKRS4H58SH113256",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/df5f992c6eb1.html",
       "condition": "used",
-      "price": 40984.0,
+      "price": 40447.0,
       "price_currency": "CAD"
     },
     {
@@ -190,15 +150,21 @@
       "vin": "2HKRS6H92SH203842",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/e92c8cf1adad.html",
       "condition": "used",
-      "price": 43886.0,
+      "price": 42984.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2025 Honda CR-V Hybrid",
+      "vin": "2HKRS6H92SH204831",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/70c5fe98da63.html",
+      "condition": "used"
     },
     {
       "name": "Used2025 Honda HR-V",
       "vin": "3CZRZ2H72SM102940",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/48a1ef9cd135.html",
       "condition": "used",
-      "price": 38946.0,
+      "price": 37877.0,
       "price_currency": "CAD"
     },
     {
@@ -206,8 +172,14 @@
       "vin": "KMHLM4DG5SU870494",
       "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/d3b5801dd27d.html",
       "condition": "used",
-      "price": 23447.0,
+      "price": 22997.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2027 Honda CR-V Hybrid",
+      "vin": "2HKRS6H9XVH201938",
+      "url": "https://willyml1979-dotcom.github.io/honda-fort-st-john-bwb-motors-ltd-mirror/used/732b64deb330.html",
+      "condition": "used"
     },
     {
       "name": "New2026 Honda Civic Sedan",
